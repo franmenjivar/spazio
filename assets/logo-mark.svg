@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="Spazio">
+  <rect width="48" height="48" rx="12" fill="#1B3A2F"/>
+  <!-- caja isométrica -->
+  <polygon points="24,9 37,16.5 24,24 11,16.5" fill="#FFFFFF"/>
+  <polygon points="11,16.5 24,24 24,39 11,31.5" fill="#FFFFFF" fill-opacity="0.78"/>
+  <polygon points="24,24 37,16.5 37,31.5 24,39" fill="#C8EF4F"/>
+  <!-- cinta de la caja -->
+  <polygon points="17.5,12.75 30.5,20.25 30.5,22.5 17.5,15" fill="#1B3A2F" fill-opacity="0.18"/>
+</svg>

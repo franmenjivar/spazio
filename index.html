@@ -1,0 +1,529 @@
+<!doctype html>
+<html lang="es-SV">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Spazio | Almacenamiento a domicilio en El Salvador</title>
+  <meta name="description" content="Recogemos tus cajas y pertenencias, las guardamos seguras y te las devolvemos cuando las pidas. Inventario digital con fotos. Gran San Salvador y occidente de El Salvador: San Salvador, Santa Tecla, Antiguo Cuscatlán, Santa Ana, Sonsonate y Ahuachapán." />
+  <meta name="theme-color" content="#1B3A2F" />
+  <meta property="og:title" content="Spazio | Tu apartamento, con espacio de sobra" />
+  <meta property="og:description" content="Almacenamiento bajo demanda con recolección a domicilio en El Salvador." />
+  <link rel="icon" href="assets/logo-mark.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <div class="promo">
+    <span class="pill">Piloto 2027</span>
+    San Salvador y occidente · <strong>Recolección GRATIS</strong> si guardas 3 meses o más
+  </div>
+
+  <header class="nav" id="top">
+    <div class="container nav__inner">
+      <a href="#top" class="brand" aria-label="Spazio, inicio">
+        <img src="assets/logo.svg" alt="Spazio" width="131" height="32" />
+      </a>
+      <nav class="nav__links" aria-label="Principal">
+        <a href="#como-funciona">Cómo funciona</a>
+        <a href="#inventario">Inventario</a>
+        <a href="#cotizador">Precios</a>
+        <a href="#empresas">Empresas</a>
+        <a href="#faq">Preguntas</a>
+      </nav>
+      <a href="#contacto" class="btn btn--primary btn--sm">Cotiza gratis</a>
+      <button class="nav__toggle" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <p class="eyebrow">Para apartamentos y pequeños negocios · El Salvador</p>
+          <h1>Tu apartamento, <span class="hl">con espacio de sobra.</span></h1>
+          <p class="lead">El árbol de Navidad, las maletas, la bici o esas 5 cajas que no caben en ningún clóset. Pasamos por ellas, las guardamos de forma segura y te las devolvemos al día siguiente. Todo queda en tu <strong>inventario digital con fotos</strong>.</p>
+
+          <div class="segment" role="tablist" aria-label="Tipo de cliente">
+            <button role="tab" class="segment__btn is-active" data-segment="personal" aria-selected="true">Para mí</button>
+            <button role="tab" class="segment__btn" data-segment="empresa" aria-selected="false">Para mi empresa</button>
+          </div>
+
+          <form class="zip" id="zoneForm">
+            <label for="zoneSelect" class="sr-only">Tu municipio</label>
+            <select id="zoneSelect" required>
+              <option value="" disabled selected>¿Dónde vives?</option>
+              <optgroup label="Gran San Salvador">
+                <option>San Salvador</option>
+                <option>Santa Tecla</option>
+                <option>Antiguo Cuscatlán</option>
+                <option>Ciudad Merliot</option>
+                <option>Lourdes Colón</option>
+              </optgroup>
+              <optgroup label="Occidente">
+                <option>Santa Ana</option>
+                <option>Sonsonate</option>
+                <option>Ahuachapán</option>
+                <option>Armenia</option>
+                <option>Izalco</option>
+              </optgroup>
+              <option value="otra">Otra zona</option>
+            </select>
+            <button class="btn btn--accent" type="submit">Cotizar mi espacio</button>
+          </form>
+          <p class="zip__msg" id="zoneMsg" aria-live="polite"></p>
+
+          <ul class="checks">
+            <li>Pagas solo por lo que guardas</li>
+            <li>Sin contratos largos</li>
+            <li>Devolución bajo demanda</li>
+          </ul>
+        </div>
+
+        <!-- Maqueta de la app (inventario) -->
+        <div class="hero__visual" aria-hidden="true">
+          <div class="phone">
+            <div class="phone__bar"><span>9:41</span><span>●●●</span></div>
+            <div class="phone__head">
+              <p class="muted">Mi inventario</p>
+              <p class="phone__title">14 artículos · 2.1 m³</p>
+            </div>
+            <div class="inv">
+              <div class="inv__item">
+                <img class="thumb" src="assets/inventario/caja.jpg" alt="" width="44" height="44" style="object-position: center bottom">
+                <div><strong>Caja · Ropa de invierno</strong><small>SPZ-0142 · En bodega</small></div>
+              </div>
+              <div class="inv__item">
+                <img class="thumb" src="assets/inventario/bici.jpg" alt="" width="44" height="44">
+                <div><strong>Bicicleta de ruta</strong><small>SPZ-0143 · En bodega</small></div>
+              </div>
+              <div class="inv__item is-selected">
+                <img class="thumb" src="assets/inventario/arbol.jpg" alt="" width="44" height="44">
+                <div><strong>Árbol y adornos navideños</strong><small>SPZ-0144 · Seleccionado</small></div>
+                <span class="check">✓</span>
+              </div>
+              <div class="inv__item">
+                <img class="thumb" src="assets/inventario/maleta.jpg" alt="" width="44" height="44">
+                <div><strong>Maleta grande</strong><small>SPZ-0145 · En bodega</small></div>
+              </div>
+            </div>
+            <button class="phone__cta">Pedir devolución (1)</button>
+          </div>
+          <div class="float-card float-card--a">
+            <span class="dot dot--ok"></span> Recolección confirmada<br><small>Mañana, 9:00–12:00</small>
+          </div>
+          <div class="float-card float-card--b">
+            📸 Cada artículo con foto
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VALOR -->
+    <section class="section section--tight">
+      <div class="container values">
+        <article class="value">
+          <div class="value__icon">$</div>
+          <h3>Paga solo lo que guardas</h3>
+          <p>Cobramos por volumen real (m³), no por un cuarto completo. Más barato que rentar una minibodega tradicional.</p>
+        </article>
+        <article class="value">
+          <div class="value__icon">▦</div>
+          <h3>Inventario con fotos</h3>
+          <p>Fotografiamos y etiquetamos cada caja y artículo. Ves todo desde tu celular, sin abrir cajas a ciegas.</p>
+        </article>
+        <article class="value">
+          <div class="value__icon">⇄</div>
+          <h3>De vuelta al día siguiente</h3>
+          <p>Seleccionas uno o varios artículos y te los llevamos a tu puerta al día siguiente, desde $3. ¿Urgente? El mismo día por $20.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- CÓMO FUNCIONA -->
+    <section class="section" id="como-funciona">
+      <div class="container">
+        <header class="section__head">
+          <p class="eyebrow">Cómo funciona</p>
+          <h2>Guardar tus cosas nunca fue tan fácil</h2>
+        </header>
+        <ol class="steps">
+          <li class="step">
+            <span class="step__n">1</span>
+            <h3>Agenda</h3>
+            <p>Cotiza en línea y elige el día y la hora de tu recolección.</p>
+          </li>
+          <li class="step">
+            <span class="step__n">2</span>
+            <h3>Recogemos</h3>
+            <p>Llegamos a tu casa u oficina con vehículo panel o pickup y cargamos todo.</p>
+          </li>
+          <li class="step">
+            <span class="step__n">3</span>
+            <h3>Guardamos</h3>
+            <p>Etiquetamos, fotografiamos y acomodamos todo en nuestro espacio de almacenaje privado.</p>
+          </li>
+          <li class="step">
+            <span class="step__n">4</span>
+            <h3>Te lo devolvemos</h3>
+            <p>Pide desde tu inventario antes de las 5 p.m. y te lo llevamos al día siguiente.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- INVENTARIO DIGITAL -->
+    <section class="section section--alt" id="inventario">
+      <div class="container inv-section">
+        <div class="inv-demo" aria-hidden="true">
+          <div class="inv-demo__bar">
+            <span class="inv-demo__search">🔍 árbol</span>
+            <span class="chip chip--on">Todo</span><span class="chip">Cajas</span><span class="chip">Temporada</span><span class="chip">Deporte</span>
+          </div>
+          <div class="inv-demo__grid">
+            <article class="icard is-picked">
+              <div class="icard__photo"><img src="assets/inventario/arbol.jpg" alt="" loading="lazy" width="480" height="360"><span class="icard__check">✓</span></div>
+              <strong>Árbol de Navidad</strong>
+              <small>SPZ-0000142</small>
+              <span class="status status--store">En bodega</span>
+            </article>
+            <article class="icard">
+              <div class="icard__photo"><img src="assets/inventario/caja.jpg" alt="" loading="lazy" width="480" height="360" style="object-position: center bottom"></div>
+              <strong>Caja · Adornos</strong>
+              <small>Esferas, luces, nacimiento</small>
+              <span class="status status--store">En bodega</span>
+            </article>
+            <article class="icard">
+              <div class="icard__photo"><img src="assets/inventario/bici.jpg" alt="" loading="lazy" width="480" height="360"></div>
+              <strong>Bicicleta</strong>
+              <small>SPZ-0000143</small>
+              <span class="status status--way">En camino · mañana</span>
+            </article>
+            <article class="icard">
+              <div class="icard__photo"><img src="assets/inventario/maleta.jpg" alt="" loading="lazy" width="480" height="360"></div>
+              <strong>Maleta grande</strong>
+              <small>SPZ-0000150</small>
+              <span class="status status--store">En bodega</span>
+            </article>
+          </div>
+          <div class="inv-demo__cta">1 artículo seleccionado · <strong>Pedir para mañana</strong></div>
+        </div>
+
+        <div class="inv-copy">
+          <p class="eyebrow">Inventario digital</p>
+          <h2>Ves todo lo que guardaste, sin abrir una sola caja</h2>
+          <p class="lead">Cada cosa que recogemos entra a tu inventario en línea con foto, etiqueta y estado. Lo revisas desde el celular y pides solo lo que necesitas.</p>
+          <ul class="inv-feats">
+            <li><span class="inv-feats__icon">📸</span><div><strong>Fotos de cada artículo</strong><p>Fotografiamos todo al recibirlo. En las cajas anotamos lo que nos digas que hay dentro.</p></div></li>
+            <li><span class="inv-feats__icon">▣</span><div><strong>Etiqueta QR única</strong><p>Cada caja y artículo lleva su código. Sabemos dónde está en todo momento.</p></div></li>
+            <li><span class="inv-feats__icon">🔎</span><div><strong>Busca, selecciona y pide</strong><p>Escribe "árbol", márcalo y lo recibes al día siguiente. Lo demás sigue guardado.</p></div></li>
+            <li><span class="inv-feats__icon">🕑</span><div><strong>Historial completo</strong><p>Ves cuándo entró, cuándo salió y en qué estado está cada cosa.</p></div></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- COTIZADOR -->
+    <section class="section" id="cotizador">
+      <div class="container">
+        <header class="section__head">
+          <p class="eyebrow">Precios</p>
+          <h2>Siempre pagas el precio más bajo</h2>
+          <p class="muted">Desde <strong>$3/mes</strong>. Calculamos tu cuota por artículo y por m³, y te cobramos la que salga más barata. Si retiras cosas, tu cuota baja el mes siguiente.</p>
+        </header>
+
+        <div class="quote">
+          <div class="quote__items" id="quoteItems">
+            <!-- se llena desde main.js -->
+          </div>
+
+          <aside class="quote__result" aria-live="polite">
+            <p class="muted">Tu espacio</p>
+            <p class="quote__plan" id="qPlan">—</p>
+            <p class="quote__vol" id="qVol">0 m³ estimados</p>
+            <p class="quote__price"><span id="qPrice">$0</span><small>/mes</small></p>
+            <label class="field">
+              <span>¿Cuánto tiempo guardarás?</span>
+              <select id="qTerm"></select>
+            </label>
+            <ul class="quote__breakdown" id="qBreakdown"></ul>
+            <a href="#contacto" class="btn btn--accent btn--block" id="qCta">Reservar mi espacio</a>
+            <p class="fineprint">Precios referenciales en USD para el piloto. El volumen final se confirma al recoger.</p>
+          </aside>
+        </div>
+
+        <div class="rates">
+          <div class="rates__table">
+            <h3>Plan por m³</h3>
+            <p class="muted">Para cuando guardas mucho. Cada tramo se cobra a su tarifa.</p>
+            <table id="tiers"></table>
+          </div>
+          <div class="rates__examples">
+            <h3>Ejemplos</h3>
+            <div class="plans" id="plans"><!-- main.js --></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EMPRESAS -->
+    <section class="section" id="empresas">
+      <div class="container biz">
+        <div class="biz__copy">
+          <p class="eyebrow eyebrow--accent">Spazio Empresas</p>
+          <h2>Para tu negocio, aunque sea poquito</h2>
+          <p class="lead">¿5 cajas de inventario, el archivo del año pasado o un compresor que estorba en el local? Lo recogemos, lo guardamos y te lo llevamos cuando lo necesites. Sin alquilar una bodega entera.</p>
+          <ul class="checks checks--col">
+            <li>Inventario con fotos de cada caja y artículo</li>
+            <li>Desde una caja: pagas por artículo, no por bodega</li>
+            <li>Varios usuarios por empresa</li>
+            <li>Recolecciones programadas</li>
+            <li>Factura con crédito fiscal</li>
+          </ul>
+          <a href="#contacto" class="btn btn--primary" data-set-segment="empresa">Hablar con ventas</a>
+        </div>
+        <div class="biz__grid">
+          <div class="biz__tile"><strong>Inventario</strong><span>Las cajas que no caben en el local</span></div>
+          <div class="biz__tile"><strong>Archivo</strong><span>Documentos y expedientes</span></div>
+          <div class="biz__tile"><strong>Material POP</strong><span>Displays y promocionales</span></div>
+          <div class="biz__tile"><strong>Mobiliario</strong><span>Oficinas en remodelación</span></div>
+          <div class="biz__tile"><strong>Eventos</strong><span>Equipo y decoración</span></div>
+          <div class="biz__tile"><strong>Equipo y herramientas</strong><span>Compresores, escaleras, taladros</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUÉ PUEDES GUARDAR -->
+    <section class="section section--alt">
+      <div class="container">
+        <header class="section__head">
+          <p class="eyebrow">¿Qué puedes guardar?</p>
+          <h2>Casi todo lo que ya no te cabe</h2>
+        </header>
+        <div class="store">
+          <div class="store__col">
+            <h3>✓ Sí guardamos</h3>
+            <ul class="tags">
+              <li>Cajas</li><li>Ropa de temporada</li><li>Maletas</li><li>Bicicletas</li>
+              <li>Muebles</li><li>Electrodomésticos</li><li>Decoración</li><li>Libros</li>
+              <li>Equipo deportivo</li><li>Mercancía</li><li>Archivo</li><li>Herramientas</li>
+            </ul>
+          </div>
+          <div class="store__col store__col--no">
+            <h3>✕ No guardamos</h3>
+            <ul class="tags">
+              <li>Alimentos perecederos</li><li>Materiales inflamables</li><li>Armas</li>
+              <li>Animales o plantas</li><li>Dinero o joyas</li><li>Sustancias ilegales</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEGURIDAD -->
+    <section class="section">
+      <div class="container">
+        <header class="section__head">
+          <p class="eyebrow">Seguridad</p>
+          <h2>Tus cosas, cuidadas como nuestras</h2>
+        </header>
+        <div class="values values--4">
+          <article class="value"><div class="value__icon">⚿</div><h3>Espacio privado</h3><p>Sin acceso al público. Solo nuestro equipo manipula tus cosas.</p></article>
+          <article class="value"><div class="value__icon">◉</div><h3>Monitoreado</h3><p>Espacio cerrado con llave y monitoreado con cámara.</p></article>
+          <article class="value"><div class="value__icon">▣</div><h3>Etiqueta QR</h3><p>Trazabilidad de cada artículo, desde tu casa hasta que vuelve a ti.</p></article>
+          <article class="value"><div class="value__icon">⛨</div><h3>Protección</h3><p>Cobertura contra pérdida o daño según el valor que declares.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- COBERTURA -->
+    <section class="section section--dark" id="cobertura">
+      <div class="container coverage">
+        <div>
+          <p class="eyebrow eyebrow--light">Cobertura</p>
+          <h2>Gran San Salvador y el occidente del país</h2>
+          <p class="lead">Recogemos y entregamos al día siguiente en estas zonas. Después vamos por el resto de Centroamérica.</p>
+          <p class="zones__label">Gran San Salvador</p>
+          <ul class="zones">
+            <li class="zone zone--on">San Salvador</li>
+            <li class="zone zone--on">Santa Tecla</li>
+            <li class="zone zone--on">Antiguo Cuscatlán</li>
+            <li class="zone zone--on">Ciudad Merliot</li>
+            <li class="zone zone--on">Lourdes Colón</li>
+          </ul>
+          <p class="zones__label">Occidente</p>
+          <ul class="zones">
+            <li class="zone zone--on">Santa Ana</li>
+            <li class="zone zone--on">Sonsonate</li>
+            <li class="zone zone--on">Ahuachapán</li>
+            <li class="zone zone--on">Armenia</li>
+            <li class="zone zone--on">Izalco</li>
+          </ul>
+          <ul class="zones zones--soon">
+            <li class="zone">Guatemala <small>Pronto</small></li>
+            <li class="zone">Honduras <small>Pronto</small></li>
+            <li class="zone">Costa Rica <small>Pronto</small></li>
+          </ul>
+        </div>
+        <svg class="map" viewBox="0 0 340 240" aria-hidden="true">
+          <defs>
+            <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#C8EF4F" stop-opacity=".40"/>
+              <stop offset="100%" stop-color="#C8EF4F" stop-opacity="0"/>
+            </radialGradient>
+          </defs>
+          <circle cx="85" cy="115" r="95" fill="url(#glow)"/>
+          <circle cx="250" cy="125" r="85" fill="url(#glow)"/>
+          <g stroke="#C8EF4F" stroke-width="1.5" fill="none" opacity=".7" stroke-dasharray="4 5">
+            <path d="M40 100 Q70 75 105 62"/>
+            <path d="M105 62 Q100 120 85 170"/>
+            <path d="M85 170 Q150 175 200 120"/>
+            <path d="M200 120 Q220 132 240 135"/>
+            <path d="M240 135 Q265 118 292 112"/>
+          </g>
+          <g font-family="Plus Jakarta Sans, sans-serif" font-size="11" font-weight="600" fill="#fff" text-anchor="middle">
+            <circle cx="40" cy="100" r="5"/>  <text x="40" y="118">Ahuachapán</text>
+            <circle cx="105" cy="62" r="6"/>  <text x="105" y="50">Santa Ana</text>
+            <circle cx="85" cy="170" r="5"/>  <text x="85" y="188">Sonsonate</text>
+            <circle cx="200" cy="120" r="4"/> <text x="200" y="108">Lourdes</text>
+            <circle cx="240" cy="135" r="5"/> <text x="240" y="153">Santa Tecla</text>
+            <circle cx="292" cy="112" r="6"/> <text x="292" y="100">San Salvador</text>
+          </g>
+          <g font-family="Plus Jakarta Sans, sans-serif" font-size="9" font-weight="700" letter-spacing="1.5" fill="rgba(255,255,255,.45)" text-anchor="middle">
+            <text x="80" y="226">OCCIDENTE</text>
+            <text x="258" y="226">GRAN SAN SALVADOR</text>
+          </g>
+        </svg>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+      <div class="container container--narrow">
+        <header class="section__head">
+          <p class="eyebrow">Preguntas frecuentes</p>
+          <h2>Lo que todos preguntan</h2>
+        </header>
+        <div class="faq">
+          <details>
+            <summary>¿Cómo calculan cuánto pago?</summary>
+            <p>Cada artículo tiene un precio mensual: una caja $2.40, un árbol de Navidad $3, una maleta $5. Si guardas muchas cosas, sale más barato el plan por m³, que arranca en $25 por 1 m³ (unas 15 cajas). Cada mes calculamos las dos opciones y te cobramos la más baja. La cuota mínima es $3.</p>
+          </details>
+          <details>
+            <summary>¿La recolección tiene costo?</summary>
+            <p>La recolección es <strong>gratis</strong> si guardas 3 meses o más. Para estancias más cortas cuesta $3 (hasta 5 cajas o artículos pequeños) o $5 (artículos grandes).</p>
+          </details>
+          <details>
+            <summary>¿Cuánto tarda y cuánto cuesta recibir mis cosas de vuelta?</summary>
+            <p>Si pides antes de las 5 p.m., te lo llevamos <strong>al día siguiente</strong>, de lunes a sábado, por $3 (hasta 5 cajas o artículos pequeños) o $5 (artículos grandes). ¿Lo necesitas hoy? La entrega el mismo día cuesta $20, sujeta a disponibilidad.</p>
+          </details>
+          <details>
+            <summary>¿Hay descuento si pago por adelantado?</summary>
+            <p>Sí: 10% de descuento si pagas 6 meses por adelantado y 15% si pagas 12 meses.</p>
+          </details>
+          <details>
+            <summary>¿Necesito tener mis propias cajas?</summary>
+            <p>Puedes usar las tuyas o pedirnos cajas Spazio resistentes y del tamaño estándar, que te llevamos antes de la recolección.</p>
+          </details>
+          <details>
+            <summary>¿Puedo pedir solo una parte de mis cosas?</summary>
+            <p>Sí. Desde tu inventario seleccionas los artículos o cajas que necesitas y te los llevamos. Lo demás sigue guardado.</p>
+          </details>
+          <details>
+            <summary>¿Hay contrato mínimo?</summary>
+            <p>No hay contratos largos. Pagas mes a mes y puedes cancelar cuando quieras. La permanencia de 3 meses solo aplica para obtener la recolección gratis.</p>
+          </details>
+          <details>
+            <summary>¿Puedo visitar la bodega?</summary>
+            <p>Por seguridad, la bodega no es de acceso público. Tú ves todo desde tu inventario con fotos y nosotros te llevamos lo que pidas.</p>
+          </details>
+          <details>
+            <summary>Tengo una empresa, ¿cómo funciona para mí?</summary>
+            <p>Guardamos tu archivo, mobiliario o mercancía con inventario fotográfico, recolecciones programadas y tarifas por volumen mensual. Escríbenos y armamos una propuesta a la medida.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section class="section section--alt" id="contacto">
+      <div class="container cta">
+        <div class="cta__copy">
+          <p class="eyebrow">Únete al piloto</p>
+          <h2>Reserva tu espacio</h2>
+          <p class="lead">Déjanos tus datos y te contactamos por WhatsApp para confirmar la cotización y agendar tu recolección.</p>
+          <ul class="checks checks--col">
+            <li>Respuesta el mismo día hábil</li>
+            <li>Precio especial para los primeros clientes del piloto</li>
+          </ul>
+        </div>
+        <form class="form" id="leadForm" novalidate>
+          <div class="segment segment--full" role="tablist" aria-label="Tipo de cliente">
+            <button type="button" role="tab" class="segment__btn is-active" data-segment="personal" aria-selected="true">Personal</button>
+            <button type="button" role="tab" class="segment__btn" data-segment="empresa" aria-selected="false">Empresa</button>
+          </div>
+          <label>Nombre
+            <input name="nombre" required autocomplete="name" />
+          </label>
+          <label class="only-empresa" hidden>Empresa
+            <input name="empresa" autocomplete="organization" />
+          </label>
+          <label>WhatsApp
+            <input name="telefono" type="tel" required placeholder="7000-0000" autocomplete="tel" />
+          </label>
+          <label>Zona
+            <select name="zona" required>
+              <option value="" disabled selected>Selecciona</option>
+              <optgroup label="Gran San Salvador">
+                <option>San Salvador</option>
+                <option>Santa Tecla</option>
+                <option>Antiguo Cuscatlán</option>
+                <option>Ciudad Merliot</option>
+                <option>Lourdes Colón</option>
+              </optgroup>
+              <optgroup label="Occidente">
+                <option>Santa Ana</option>
+                <option>Sonsonate</option>
+                <option>Ahuachapán</option>
+                <option>Armenia</option>
+                <option>Izalco</option>
+              </optgroup>
+              <option>Otra zona</option>
+            </select>
+          </label>
+          <label>¿Qué quieres guardar?
+            <textarea name="mensaje" rows="3" placeholder="Ej. 8 cajas, una bicicleta y un sillón"></textarea>
+          </label>
+          <input type="hidden" name="cotizacion" id="leadQuote" />
+          <button class="btn btn--accent btn--block" type="submit">Enviar por WhatsApp</button>
+          <p class="form__msg" id="leadMsg" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div>
+        <img src="assets/logo.svg" alt="Spazio" width="131" height="32" class="footer__logo" />
+        <p class="muted">Almacenamiento bajo demanda.<br>Gran San Salvador y occidente, El Salvador.</p>
+      </div>
+      <nav class="footer__links" aria-label="Pie de página">
+        <a href="#como-funciona">Cómo funciona</a>
+        <a href="#cotizador">Precios</a>
+        <a href="#empresas">Empresas</a>
+        <a href="#faq">Preguntas</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <p class="muted footer__copy">© <span id="year"></span> Spazio. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="main.js" defer></script>
+</body>
+</html>
